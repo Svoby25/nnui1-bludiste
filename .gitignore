@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/
+build/
+dist/
+build.log
+report/
+odevzdani/
+mazes/*.pdf
+tools/make_report.py
+tools/
+*.spec
